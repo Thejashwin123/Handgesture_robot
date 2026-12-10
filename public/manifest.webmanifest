@@ -1,0 +1,10 @@
+{
+  "name": "AegisDrive Gesture HUD",
+  "short_name": "AegisDrive",
+  "description": "Offline AI hand gesture recognition & ESP32 BLE industrial vehicle controller",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b10",
+  "theme_color": "#070b10",
+  "orientation": "any"
+}
